@@ -6,6 +6,52 @@ Entries are arranged newest first.
 
 ---
 
+## ☀️ Tuesday, December 29, 2026
+
+### 🔎 1 · Wake up curious
+
+😄 My brain wants a definitive answer before breakfast. I offered toast. Apparently uncertainty is easier with butter.
+
+✨ *An Agape original:* May wonder lend your practical Tuesday a telescope for looking at impossible gardens.
+
+🧐 Notice something transparent today: what does it let you see, and what does it quietly distort?
+
+### 🧪 2 · Today’s tiny experiment · safe to fail
+
+🔬 Hypothesis: giving one recurring thought a silly weather-report voice might loosen its grip. Try once; notice “lighter,” “same,” or “absolutely not, weatherman.” All useful results.
+
+🗣️ **La llovizna** = drizzle (lah yoh-VEES-nah). Say “Hay llovizna” — “There’s drizzle” — once as a forecast, once as gossip.
+
+✋ With your non-dominant hand, squeeze a scrap of paper into a tiny raincloud. No water required; the furniture thanks you.
+
+### 🌿 3 · Ground
+
+🙏 Universe, thank you for water to drink and a morning in which to receive it.
+
+💛 Name one way you kept going when it would have been easier not to. Offer that part of yourself a quiet thank-you.
+
+🪨 If you wish, name what matters most today and give it a little shelter from everything clamoring to matter.
+
+### 🤍 Gaol · no audition, just your words.
+
+I am worthy of love and attention
+I am enough just as I am
+I am deserving of happiness and success
+I embrace growth and strength
+I am confident in my uniqueness
+I am resilient and can handle anything
+I believe in my abilities and strengths
+I trust myself to make the right decisions
+I attract positivity and abundance
+
+### 🎲 The bead string
+
+🎲 Pick today’s forecast for the brain-weather experiment: 🪶 lighter · 🧱 unchanged · 🦆 weatherman fired.
+
+🔭 **Today’s bead glyph: a telescope**, for looking at impossible gardens.
+
+---
+
 ## ☀️ Monday, December 28, 2026
 
 ### 🔎 1 · Wake up curious
