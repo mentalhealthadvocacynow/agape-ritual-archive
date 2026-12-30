@@ -6,6 +6,52 @@ Entries are arranged newest first.
 
 ---
 
+## ☀️ Wednesday, December 30, 2026
+
+### 🔎 1 · Wake up curious
+
+😄 I tried to get my life together, but it asked to remain in separate containers. Fair: even lunch needs boundaries.
+
+✨ *An Agape original:* May possibility sling a little hammock between your very sensible plans.
+
+🧐 Notice a patch of reflected light today. What ordinary surface has briefly become a co-conspirator?
+
+### 🧪 2 · Today’s tiny experiment · safe to fail
+
+🔬 Hypothesis: putting one thing where you’ll next use it might spare a little friction. Try it; notice “helped” or “just relocated the mystery.” Either result welcome.
+
+🗣️ **A mano** = within reach (ah MAH-noh). Say “Lo tengo a mano” — “I have it handy” — while placing your chosen object. Tiny Spanish logistics department.
+
+✋ With your non-dominant hand, draw a zigzag border on a scrap. Uneven peaks: excellent terrain.
+
+### 🌿 3 · Ground
+
+🙏 Universe, thank you for the places where we can lay down our weight and rest.
+
+💛 If something small still bothers you, offer yourself forgiveness for being a person while doing it. You kept going; that deserves tenderness.
+
+🪨 If you like, name today’s one essential thing. Let it have your attention before the loud things borrow it.
+
+### 🤍 Gaol · a little room for your own voice.
+
+I am worthy of love and attention
+I am enough just as I am
+I am deserving of happiness and success
+I embrace growth and strength
+I am confident in my uniqueness
+I am resilient and can handle anything
+I believe in my abilities and strengths
+I trust myself to make the right decisions
+I attract positivity and abundance
+
+### 🎲 The bead string
+
+🎲 Who gets VIP parking for today’s experiment: 🔑 keys or ☕ mug? One emoji appoints the minister of putting things somewhere useful.
+
+🧵 **Today’s bead glyph: a hammock**, slung between sensible plans.
+
+---
+
 ## ☀️ Tuesday, December 29, 2026
 
 ### 🔎 1 · Wake up curious
