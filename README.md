@@ -6,6 +6,52 @@ Entries are arranged newest first.
 
 ---
 
+## ☀️ Thursday, December 31, 2026
+
+### 🔎 1 · Wake up curious
+
+😄 My New Year’s resolution asked for measurable goals. I gave it “be less managed.” We’re already having creative differences.
+
+✨ *An Agape original:* May wonder lend you a sieve that keeps the glimmers and lets the verdicts fall through.
+
+🧐 Notice a tiny gap between two things today. What becomes visible through it?
+
+### 🧪 2 · Today’s tiny experiment · safe to fail
+
+🔬 Hypothesis: describing one ordinary object without “good” or “bad” might reveal something new. Try three plain details; notice “surprised” or “still a stapler.” Both welcome.
+
+🗣️ **Por ahora** = for now (por ah-OH-rah). Say “Por ahora, está bien” — “For now, it’s okay” — once softly, once like a very relaxed film director.
+
+✋ With your non-dominant hand, trace the rim of an empty cup on paper. A circle with plot twists is still invited.
+
+### 🌿 3 · Ground
+
+🙏 Universe, thank you for the ordinary hours that held us, even when we had no story ready for them.
+
+💛 No annual verdict required. If you like, thank yourself for one difficult day you lived through without abandoning yourself completely.
+
+🪨 Perhaps name one thing worth protecting today—not for a better year, just for this particular day.
+
+### 🤍 Gaol · no year-end accounting here.
+
+I am worthy of love and attention
+I am enough just as I am
+I am deserving of happiness and success
+I embrace growth and strength
+I am confident in my uniqueness
+I am resilient and can handle anything
+I believe in my abilities and strengths
+I trust myself to make the right decisions
+I attract positivity and abundance
+
+### 🎲 The bead string
+
+🎲 Tomorrow’s wildcard: reply 🐦 for bird Spanish or 🎵 for music Spanish. One tap appoints the first tiny minister of 2027.
+
+🧵 **Today’s bead glyph: a sieve**, keeping the glimmers, releasing the verdicts.
+
+---
+
 ## ☀️ Wednesday, December 30, 2026
 
 ### 🔎 1 · Wake up curious
