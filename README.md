@@ -6,6 +6,52 @@ Entries are arranged newest first.
 
 ---
 
+## ☀️ Friday, January 1, 2027
+
+### 🔎 1 · Wake up curious
+
+😄 The calendar said “new year, new you.” I asked whether the old one could at least keep the snacks. Growth needn’t be an eviction.
+
+✨ *An Agape original:* May wonder place a small acorn in the palm of your grandest plans.
+
+🧐 Spot something held together without glue today. What’s doing the holding?
+
+### 🧪 2 · Today’s tiny experiment · safe to fail
+
+🔬 Hypothesis: replacing one unnecessary apology with a plain thank-you might feel different. Try “Thanks for waiting”; notice easier, awkward, or no difference. All welcome, no apology audit.
+
+🗣️ **A tu ritmo** = at your own pace (ah too REET-moh). Say “Voy a mi ritmo” — “I’m going at my own pace” — aloud, like a snail declining express delivery.
+
+✋ With your non-dominant hand, balance a pencil across two fingers for a moment over a table. Tiny circus; very low altitude.
+
+### 🌿 3 · Ground
+
+🙏 Universe, thank you for the familiar things we do not have to become new to receive.
+
+💛 If you wish, thank yourself for one way you stayed on your own side. Even imperfectly, you were worth staying with.
+
+🪨 Perhaps choose one thing that matters today and let it remain small enough to protect.
+
+### 🤍 Gaol · nothing to become before these belong to you.
+
+I am worthy of love and attention
+I am enough just as I am
+I am deserving of happiness and success
+I embrace growth and strength
+I am confident in my uniqueness
+I am resilient and can handle anything
+I believe in my abilities and strengths
+I trust myself to make the right decisions
+I attract positivity and abundance
+
+### 🎲 The bead string
+
+🐌 Predict today’s thank-you experiment in one word: smooth, clunky, or secretly-a-snail?
+
+🧵 **Today’s bead glyph: an acorn**, held in the palm of grand plans.
+
+---
+
 ## ☀️ Thursday, December 31, 2026
 
 ### 🔎 1 · Wake up curious
